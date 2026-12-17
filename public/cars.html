@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos véhicules - AutoLocation</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <h1>AutoLocation</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="/">Accueil</a></li>
+                    <li><a href="/cars.html" class="active">Véhicules</a></li>
+                    <li><a href="/about.html">À propos</a></li>
+                    <li><a href="/contact.html">Contact</a></li>
+                </ul>
+                <button class="btn btn-primary">Réserver</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Notre flotte de véhicules</h1>
+            <p>Trouvez le véhicule parfait pour vos besoins</p>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="category">Catégorie</label>
+                    <select id="category" name="category">
+                        <option value="">Toutes les catégories</option>
+                        <option value="Économique">Économique</option>
+                        <option value="Berline">Berline</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Premium">Premium</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="transmission">Transmission</label>
+                    <select id="transmission" name="transmission">
+                        <option value="">Toutes</option>
+                        <option value="Manuelle">Manuelle</option>
+                        <option value="Automatique">Automatique</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="priceRange">Prix maximum</label>
+                    <input type="range" id="priceRange" name="priceRange" min="0" max="150" value="150">
+                    <span id="priceValue">150€/jour</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cars List -->
+    <section class="cars-list-section">
+        <div class="container">
+            <div class="cars-grid" id="carsList">
+                <!-- Cars will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>AutoLocation</h3>
+                    <p>Votre partenaire de confiance pour la location de véhicules</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Location courte durée</a></li>
+                        <li><a href="#">Location longue durée</a></li>
+                        <li><a href="#">Location professionnelle</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Aide</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>contact@autolocation.fr</li>
+                        <li>01 23 45 67 89</li>
+                        <li>Paris, France</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AutoLocation. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/scripts/cars.js"></script>
+</body>
+</html>
